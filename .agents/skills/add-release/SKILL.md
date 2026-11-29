@@ -28,7 +28,7 @@ Update the requested release in `src/app/projects.json`, preserving the other en
 
 ## Upload assets and add the entry
 
-- The configured asset location is currently `gs://typedef/jejunemoon/`, with public origin `https://storage.googleapis.com/typedef/jejunemoon`. Re-read `README.md` before uploading in case it has changed.
+- The configured asset location is currently `gs://typedef/jejunemoon/`, with public origin `https://cdn.typedefinc.com/jejunemoon`. Re-read `README.md` before uploading in case it has changed.
 - When the user requests uploads as part of adding the release, that authorizes uploading its prepared artwork and snippets to the configured destination. Otherwise ask before the external upload. Use the active gcloud account; do not change bucket permissions or account configuration.
 - Upload only the selected files, preserving the paths below `public/`, with `gcloud storage cp --no-clobber`. Set `image/jpeg` for JPEG covers and `audio/mpeg` for MP3s. Do not overwrite existing objects without authorization; use a new filename for a replacement if appropriate.
 - Wait for each upload command to complete. If an upload is blocked or skipped because the object exists, resolve the cause or report it; do not claim the new asset was uploaded.

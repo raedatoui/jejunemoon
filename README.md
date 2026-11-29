@@ -15,7 +15,7 @@ pnpm dev
 Set the asset origin in `.env.local`:
 
 ```dotenv
-NEXT_PUBLIC_CDN_URL=https://storage.googleapis.com/typedef/jejunemoon
+NEXT_PUBLIC_CDN_URL=https://cdn.typedefinc.com/jejunemoon
 ```
 
 Album artwork, platform icons, logos, and audio snippets use this URL. Leave it unset or empty
