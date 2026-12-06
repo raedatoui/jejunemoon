@@ -284,6 +284,59 @@
             ],
             "snippet": "/snippets/nazare-1.mp3",
             "snippets": ["/snippets/nazare-1.mp3"]
+        },
+        {
+            "title": "SKIN (mmeadows Remix)",
+            "thumb": "/albums/5G7ltkRiaPMxgMx8UBLI8k.jpg",
+            "artist": "Mina",
+            "year": "2026",
+            "releaseDate": "2026-11-13",
+            "format": "Single",
+            "genre": "Alternative",
+            "links": [
+                {
+                    "platform": "Spotify",
+                    "url": "https://open.spotify.com/album/5G7ltkRiaPMxgMx8UBLI8k"
+                },
+                {
+                    "platform": "Apple Music",
+                    "url": "https://music.apple.com/us/album/skin-mmeadows-remix-single/6810414000"
+                },
+                {
+                    "platform": "iTunes",
+                    "url": "https://music.apple.com/us/album/skin-mmeadows-remix-single/6810414000?app=itunes"
+                },
+                {
+                    "platform": "Deezer",
+                    "url": "https://www.deezer.com/album/1075144512"
+                },
+                {
+                    "platform": "Amazon Music",
+                    "url": "https://music.amazon.com/albums/B0HJB431P6"
+                },
+                {
+                    "platform": "YouTube",
+                    "url": "https://www.youtube.com/playlist?list=OLAK5uy_ly1AfhZPok0fqMNI5LbaJZxJCL8EzX0jg"
+                },
+                {
+                    "platform": "SoundCloud",
+                    "url": "https://soundcloud.com/listentomina/skin-mmeadowsremix"
+                },
+                {
+                    "platform": "Tidal",
+                    "url": "https://tidal.com/album/559869556"
+                },
+                {
+                    "platform": "Pandora",
+                    "url": "https://www.pandora.com/TR:213039417"
+                },
+                {
+                    "platform": "Amazon",
+                    "url": "https://amazon.com/dp/B0HJB698NR"
+                }
+            ],
+            "snippet": "/snippets/skin-mmeadows-remix-1.mp3",
+            "snippets": ["/snippets/skin-mmeadows-remix-1.mp3"]
         }
     ]
 }
